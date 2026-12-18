@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="860" height="175" viewBox="0 0 860 175" role="img" aria-label="stats">
 <rect width="860" height="175" rx="14" fill="#ffffff"/>
 <text x="36" y="34" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15" fill="#59636e">stats</text>
-<text x="36" y="62" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="30" font-weight="bold" fill="#4c1d95">0</text>
+<text x="36" y="62" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="30" font-weight="bold" fill="#4c1d95">29</text>
 <text x="36" y="88" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" fill="#59636e">repos</text>
 <rect x="36" y="104" width="12" height="12" rx="2.5" fill="#ddd6fe"/>
 <rect x="51" y="104" width="12" height="12" rx="2.5" fill="#ddd6fe"/>
@@ -15,7 +15,7 @@
 <rect x="171" y="104" width="12" height="12" rx="2.5" fill="#ebedf0"/>
 <rect x="186" y="104" width="12" height="12" rx="2.5" fill="#ebedf0"/>
 <rect x="201" y="104" width="12" height="12" rx="2.5" fill="#ebedf0"/>
-<text x="241" y="62" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="30" font-weight="bold" fill="#4c1d95">0</text>
+<text x="241" y="62" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="30" font-weight="bold" fill="#4c1d95">6</text>
 <text x="241" y="88" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" fill="#59636e">seguidores</text>
 <rect x="241" y="104" width="12" height="12" rx="2.5" fill="#ddd6fe"/>
 <rect x="256" y="104" width="12" height="12" rx="2.5" fill="#ddd6fe"/>
@@ -57,5 +57,5 @@
 <rect x="786" y="104" width="12" height="12" rx="2.5" fill="#ebedf0"/>
 <rect x="801" y="104" width="12" height="12" rx="2.5" fill="#ebedf0"/>
 <rect x="816" y="104" width="12" height="12" rx="2.5" fill="#ebedf0"/>
-<text x="36" y="152" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15" fill="#1f2328">—</text>
+<text x="36" y="152" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15" fill="#1f2328">Python 60%  ·  TypeScript 40%</text>
 </svg>

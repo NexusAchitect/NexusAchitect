@@ -1,0 +1,38 @@
+{
+  "repos": 29,
+  "followers": 6,
+  "stars": 0,
+  "forks": 0,
+  "languages": [
+    [
+      "Python",
+      60
+    ],
+    [
+      "TypeScript",
+      40
+    ]
+  ],
+  "projects": [
+    {
+      "name": "NexusAchitect",
+      "desc": "",
+      "lang": "Python"
+    },
+    {
+      "name": "Atlas-Trading-Agents",
+      "desc": "",
+      "lang": "Python"
+    },
+    {
+      "name": "VoiceStudio-V2",
+      "desc": "VoiceStudio Official Mirror. Until @debpalash/VoiceStudio back  >>>>  ",
+      "lang": ""
+    },
+    {
+      "name": "hyperframes",
+      "desc": "Open-source AI video editor: edit your own footage, or create and rema",
+      "lang": ""
+    }
+  ]
+}
