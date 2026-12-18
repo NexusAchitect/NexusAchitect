@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="175" viewBox="0 0 860 175" role="img" aria-label="stats">
+<rect width="860" height="175" rx="14" fill="#ffffff"/>
+<text x="36" y="34" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15" fill="#59636e">stats</text>
+<text x="36" y="62" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="30" font-weight="bold" fill="#4c1d95">0</text>
+<text x="36" y="88" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" fill="#59636e">repos</text>
+<rect x="36" y="104" width="12" height="12" rx="2.5" fill="#ddd6fe"/>
+<rect x="51" y="104" width="12" height="12" rx="2.5" fill="#ddd6fe"/>
+<rect x="66" y="104" width="12" height="12" rx="2.5" fill="#ddd6fe"/>
+<rect x="81" y="104" width="12" height="12" rx="2.5" fill="#ebedf0"/>
+<rect x="96" y="104" width="12" height="12" rx="2.5" fill="#ebedf0"/>
+<rect x="111" y="104" width="12" height="12" rx="2.5" fill="#ebedf0"/>
+<rect x="126" y="104" width="12" height="12" rx="2.5" fill="#ebedf0"/>
+<rect x="141" y="104" width="12" height="12" rx="2.5" fill="#ebedf0"/>
+<rect x="156" y="104" width="12" height="12" rx="2.5" fill="#ebedf0"/>
+<rect x="171" y="104" width="12" height="12" rx="2.5" fill="#ebedf0"/>
+<rect x="186" y="104" width="12" height="12" rx="2.5" fill="#ebedf0"/>
+<rect x="201" y="104" width="12" height="12" rx="2.5" fill="#ebedf0"/>
+<text x="241" y="62" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="30" font-weight="bold" fill="#4c1d95">0</text>
+<text x="241" y="88" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" fill="#59636e">seguidores</text>
+<rect x="241" y="104" width="12" height="12" rx="2.5" fill="#ddd6fe"/>
+<rect x="256" y="104" width="12" height="12" rx="2.5" fill="#ddd6fe"/>
+<rect x="271" y="104" width="12" height="12" rx="2.5" fill="#ddd6fe"/>
+<rect x="286" y="104" width="12" height="12" rx="2.5" fill="#a78bfa"/>
+<rect x="301" y="104" width="12" height="12" rx="2.5" fill="#a78bfa"/>
+<rect x="316" y="104" width="12" height="12" rx="2.5" fill="#ebedf0"/>
+<rect x="331" y="104" width="12" height="12" rx="2.5" fill="#ebedf0"/>
+<rect x="346" y="104" width="12" height="12" rx="2.5" fill="#ebedf0"/>
+<rect x="361" y="104" width="12" height="12" rx="2.5" fill="#ebedf0"/>
+<rect x="376" y="104" width="12" height="12" rx="2.5" fill="#ebedf0"/>
+<rect x="391" y="104" width="12" height="12" rx="2.5" fill="#ebedf0"/>
+<rect x="406" y="104" width="12" height="12" rx="2.5" fill="#ebedf0"/>
+<text x="446" y="62" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="30" font-weight="bold" fill="#4c1d95">0</text>
+<text x="446" y="88" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" fill="#59636e">estrelas</text>
+<rect x="446" y="104" width="12" height="12" rx="2.5" fill="#ddd6fe"/>
+<rect x="461" y="104" width="12" height="12" rx="2.5" fill="#ddd6fe"/>
+<rect x="476" y="104" width="12" height="12" rx="2.5" fill="#ddd6fe"/>
+<rect x="491" y="104" width="12" height="12" rx="2.5" fill="#a78bfa"/>
+<rect x="506" y="104" width="12" height="12" rx="2.5" fill="#a78bfa"/>
+<rect x="521" y="104" width="12" height="12" rx="2.5" fill="#a78bfa"/>
+<rect x="536" y="104" width="12" height="12" rx="2.5" fill="#7c3aed"/>
+<rect x="551" y="104" width="12" height="12" rx="2.5" fill="#ebedf0"/>
+<rect x="566" y="104" width="12" height="12" rx="2.5" fill="#ebedf0"/>
+<rect x="581" y="104" width="12" height="12" rx="2.5" fill="#ebedf0"/>
+<rect x="596" y="104" width="12" height="12" rx="2.5" fill="#ebedf0"/>
+<rect x="611" y="104" width="12" height="12" rx="2.5" fill="#ebedf0"/>
+<text x="651" y="62" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="30" font-weight="bold" fill="#4c1d95">0</text>
+<text x="651" y="88" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" fill="#59636e">forks</text>
+<rect x="651" y="104" width="12" height="12" rx="2.5" fill="#ddd6fe"/>
+<rect x="666" y="104" width="12" height="12" rx="2.5" fill="#ddd6fe"/>
+<rect x="681" y="104" width="12" height="12" rx="2.5" fill="#ddd6fe"/>
+<rect x="696" y="104" width="12" height="12" rx="2.5" fill="#a78bfa"/>
+<rect x="711" y="104" width="12" height="12" rx="2.5" fill="#a78bfa"/>
+<rect x="726" y="104" width="12" height="12" rx="2.5" fill="#a78bfa"/>
+<rect x="741" y="104" width="12" height="12" rx="2.5" fill="#7c3aed"/>
+<rect x="756" y="104" width="12" height="12" rx="2.5" fill="#7c3aed"/>
+<rect x="771" y="104" width="12" height="12" rx="2.5" fill="#7c3aed"/>
+<rect x="786" y="104" width="12" height="12" rx="2.5" fill="#ebedf0"/>
+<rect x="801" y="104" width="12" height="12" rx="2.5" fill="#ebedf0"/>
+<rect x="816" y="104" width="12" height="12" rx="2.5" fill="#ebedf0"/>
+<text x="36" y="152" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15" fill="#1f2328">—</text>
+</svg>
