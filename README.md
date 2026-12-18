@@ -1,7 +1,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="hero-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="hero-light.svg">
-  <img alt="Clayton" src="hero-dark.svg" width="100%">
+  <img alt="Nexus Architect" src="hero-dark.svg" width="100%">
 </picture>
 
 ### sobre
@@ -10,7 +10,7 @@
 $ git log --graph --oneline
 * construindo conteúdo e automações com IA, todo dia
 * novidades, dicas e repositórios de IA — o que vale testar, sem enrolação
-* init: Clayton · Nexus Architect
+* init: Nexus Architect
 ```
 
 ### stack
