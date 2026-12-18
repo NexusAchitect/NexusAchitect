@@ -19,7 +19,7 @@ jobs:
       - name: Gerar cartões
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python3 generate.py --name CLAYTON --username "${{ github.repository_owner }}" --photo foto.jpg --out .
+        run: python3 generate.py --name "NEXUS ARCHITECT" --username "${{ github.repository_owner }}" --photo foto.jpg --out .
       - name: Commitar se mudou
         run: |
           git config user.name "github-actions[bot]"
