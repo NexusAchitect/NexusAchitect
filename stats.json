@@ -1,5 +1,5 @@
 {
-  "repos": 29,
+  "repos": 30,
   "followers": 6,
   "stars": 0,
   "forks": 0,
@@ -15,6 +15,11 @@
   ],
   "projects": [
     {
+      "name": "joyride",
+      "desc": "Skydive foreground prototype for stock Android",
+      "lang": ""
+    },
+    {
       "name": "NexusAchitect",
       "desc": "",
       "lang": "Python"
@@ -27,11 +32,6 @@
     {
       "name": "VoiceStudio-V2",
       "desc": "VoiceStudio Official Mirror. Until @debpalash/VoiceStudio back  >>>>  ",
-      "lang": ""
-    },
-    {
-      "name": "hyperframes",
-      "desc": "Open-source AI video editor: edit your own footage, or create and rema",
       "lang": ""
     }
   ]

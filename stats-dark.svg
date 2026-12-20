@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="860" height="175" viewBox="0 0 860 175" role="img" aria-label="stats">
 <rect width="860" height="175" rx="14" fill="#0d1117"/>
 <text x="36" y="34" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15" fill="#8b949e">stats</text>
-<text x="36" y="62" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="30" font-weight="bold" fill="#a78bfa">29</text>
+<text x="36" y="62" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="30" font-weight="bold" fill="#a78bfa">30</text>
 <text x="36" y="88" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" fill="#8b949e">repos</text>
 <rect x="36" y="104" width="12" height="12" rx="2.5" fill="#2a1a4a"/>
 <rect x="51" y="104" width="12" height="12" rx="2.5" fill="#2a1a4a"/>
