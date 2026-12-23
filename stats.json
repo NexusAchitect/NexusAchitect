@@ -1,5 +1,5 @@
 {
-  "repos": 30,
+  "repos": 31,
   "followers": 6,
   "stars": 0,
   "forks": 0,
@@ -15,6 +15,11 @@
   ],
   "projects": [
     {
+      "name": "FounderOS",
+      "desc": "An open-source, single-operator business command center: run a one-per",
+      "lang": ""
+    },
+    {
       "name": "joyride",
       "desc": "Skydive foreground prototype for stock Android",
       "lang": ""
@@ -28,11 +33,6 @@
       "name": "Atlas-Trading-Agents",
       "desc": "",
       "lang": "Python"
-    },
-    {
-      "name": "VoiceStudio-V2",
-      "desc": "VoiceStudio Official Mirror. Until @debpalash/VoiceStudio back  >>>>  ",
-      "lang": ""
     }
   ]
 }
