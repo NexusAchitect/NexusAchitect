@@ -1,5 +1,5 @@
 {
-  "repos": 31,
+  "repos": 32,
   "followers": 6,
   "stars": 0,
   "forks": 0,
@@ -15,6 +15,11 @@
   ],
   "projects": [
     {
+      "name": "awesome-dsh-plugin",
+      "desc": "A curated list of plugins for DeepSeek Harness (dsh) · DeepSeek Harnes",
+      "lang": ""
+    },
+    {
       "name": "FounderOS",
       "desc": "An open-source, single-operator business command center: run a one-per",
       "lang": ""
@@ -26,11 +31,6 @@
     },
     {
       "name": "NexusAchitect",
-      "desc": "",
-      "lang": "Python"
-    },
-    {
-      "name": "Atlas-Trading-Agents",
       "desc": "",
       "lang": "Python"
     }
